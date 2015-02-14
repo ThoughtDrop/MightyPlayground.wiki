@@ -9,6 +9,7 @@
 
 ### Geolocation
 [Background geolocation](https://github.com/christocracy/cordova-plugin-background-geolocation)<br>
+[Cordova Geofence Plugin](https://github.com/cowbell/cordova-plugin-geofence)<br>
 [Android location framework](https://developer.android.com/google/play-services/location.html)<br>
 [Apple location framework](https://developer.apple.com/library/ios/documentation/CoreLocation/Reference/CoreLocation_Framework/index.html)<br>
 
