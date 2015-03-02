@@ -16,6 +16,9 @@
 ### Push notifications
 [Push Overview Image](http://cdn1.raywenderlich.com/wp-content/uploads/2011/05/Push-Overview-467x500.jpg)
 
+### Local notifications
+(http://forum.ionicframework.com/t/ngcordova-local-notification-plugin/10534/2)
+
 ***
 
 [Understanding Tabs in Ionic](https://blog.nraboy.com/2014/12/understanding-tabs-ionic-framework/)<br>
