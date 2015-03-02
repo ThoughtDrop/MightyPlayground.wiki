@@ -1,0 +1,1 @@
+http://forum.ionicframework.com/t/ngcordova-local-notification-plugin/10534/2
